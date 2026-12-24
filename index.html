@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="th"><head><meta charset="utf-8">
 <title>ทริปกาญจนบุรี 26–27 ธ.ค.</title>
-<meta name="claude:search" content="แผนเที่ยวกาญจนบุรี 2 วัน 1 คืน ติ๊กเลือกสถานที่ที่อยากไป กำหนดได้ว่าไปวันเสาร์หรืออาทิตย์ แล้วหน้าเว็บจัดลำดับ เวลา และร้านฮาลาลให้ พร้อมแนะนำที่เพิ่มได้ หรือใช้แผนสำเร็จรูป ดูตารางเวลาพร้อมค่าเข้า ร้านฮาลาล สรุปค่าใช้จ่ายที่แก้ตัวเลขได้ และลิงก์นำทาง บันทึกแผนเป็นรูป PNG ได้ หน้าตาโทนน้ำตกหินปูนสีเขียวฟ้า จำแผนและจุดที่ติ๊กว่าไปแล้วไว้ในเครื่องของแต่ละคน คัดลอกลิงก์แผนส่งต่อได้ และส่งออกหรือนำเข้าการตั้งค่าเพื่อย้ายเครื่องได้ Kanchanaburi halal road trip itinerary planner.">
+<meta name="claude:search" content="แผนเที่ยวกาญจนบุรี 2 วัน 1 คืน ติ๊กเลือกสถานที่ที่อยากไป กำหนดได้ว่าไปวันเสาร์หรืออาทิตย์ แล้วหน้าเว็บจัดลำดับ เวลา และร้านฮาลาลให้ พร้อมแนะนำที่เพิ่มได้ วางลิงก์ Google Maps เพื่อเพิ่มที่เอง สลับลำดับเองได้ หรือใช้แผนสำเร็จรูป ดูตารางเวลาพร้อมค่าเข้า ร้านฮาลาล สรุปค่าใช้จ่ายที่แก้ตัวเลขได้ และลิงก์นำทาง บันทึกแผนเป็นรูป PNG ได้ หน้าตาโทนน้ำตกหินปูนสีเขียวฟ้า จำแผนและจุดที่ติ๊กว่าไปแล้วไว้ในเครื่องของแต่ละคน คัดลอกลิงก์แผนส่งต่อได้ และส่งออกหรือนำเข้าการตั้งค่าเพื่อย้ายเครื่องได้ Kanchanaburi halal road trip itinerary planner.">
 <meta name="robots" content="noindex">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anuphan:wght@400;600;700&display=swap">
@@ -56,6 +56,9 @@ a{color:var(--pool)}button{font:inherit;color:inherit;cursor:pointer}:focus-visi
 @media(max-width:560px){.dr{grid-template-columns:minmax(0,1fr)}.d3 button{flex:1;padding:0 6px}}
 .note{font-size:15px;margin-top:10px}.lnk{width:100%;height:44px;font:inherit;font-size:16px;padding:0 12px;border:2px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);margin-top:8px}.cta:disabled{opacity:.45;cursor:default}
 .ck{display:inline-flex;align-items:center;gap:8px;min-height:44px;font-size:15px;cursor:pointer;margin-right:16px}.ck input{width:22px;height:22px;accent-color:#0a6566}.t li.done h3{text-decoration:line-through;opacity:.6}.t li.done>div>p{opacity:.6}
+summary{font-size:19px;font-weight:700;cursor:pointer;min-height:44px;display:flex;align-items:center;color:var(--pool)}#addbox{padding-block:8px}#addbox textarea,.cf input,.cf select{width:100%;font:inherit;font-size:16px;padding:9px 12px;min-height:46px;border:2px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);display:block;margin-top:4px}.cf{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin:10px 0 16px}
+.tool{padding-bottom:0;display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center}.tool p{font-size:15px;color:var(--mute);flex:1 1 260px}
+.ed{display:flex;flex-wrap:wrap;gap:8px;margin:6px 0}.ed button,.ed select{min-height:44px;min-width:44px;border:2px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);font:inherit;font-size:15px;padding:0 12px;max-width:100%}.ed button:disabled{opacity:.35}.warn{color:var(--hot);font-weight:600}.st{display:flex;align-items:center;gap:10px;margin-bottom:12px}.st input{font:inherit;min-height:44px;border:2px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);padding:0 10px}
 .lk{background:none;border:0;padding:0 4px;min-height:44px;text-decoration:underline;color:var(--pool);font-weight:600}
 .fee{font-size:14px!important;font-weight:600}.fee em{font-style:normal;font-weight:400;color:var(--mute);display:block}.pay{color:var(--hot)}.free{color:var(--pool)}
 .tip{font-size:15px;margin:-6px 0 10px}.chips{display:flex;flex-wrap:wrap;gap:8px}
@@ -67,6 +70,16 @@ a{color:var(--pool)}button{font:inherit;color:inherit;cursor:pointer}:focus-visi
 <section class="band pick">
 <div class="seg" id="seg"><button data-m="my">เลือกสถานที่เอง</button><button data-m="pre">แผนสำเร็จรูป</button></div>
 <div id="my"><h2>อยากไปไหนบ้าง</h2><p class="lead">แตะเลือกได้หลายที่ ระบบจะจัดวัน ลำดับ เวลา และมื้อฮาลาลให้</p><div id="pl"></div>
+<details class="adv" id="addbox"><summary>+ เพิ่มที่เองจาก Google Maps</summary>
+<p>ใน Google Maps กดแชร์แล้วคัดลอกลิงก์ หรือแตะค้างบนแผนที่แล้วคัดลอกพิกัด นำมาวางได้เลย</p>
+<textarea id="cp" rows="3" autocomplete="off" placeholder="วางลิงก์ ข้อความที่แชร์ พิกัด หรือ Plus Code" aria-label="ข้อมูลจาก Google Maps"></textarea><p id="cst" class="note" role="status"></p>
+<div class="cf"><label for="cn">ชื่อสถานที่<input id="cn" type="text" maxlength="60" autocomplete="off"></label>
+<label for="cx" id="cxl">อยู่ใกล้ที่ไหน<select id="cx"></select></label>
+<label for="ck">ประเภท<select id="ck"><option value="p">ที่เที่ยวหรือคาเฟ่</option><option value="e">ร้านอาหารฮาลาล</option></select></label>
+<label for="cd">ใช้เวลากี่นาที<input id="cd" type="number" inputmode="numeric" min="10" max="480" step="5" value="60"></label>
+<label for="co">เปิด<input id="co" type="time" value="08:00"></label><label for="cc">ปิด<input id="cc" type="time" value="18:00"></label>
+<label for="ca">ค่าเข้าผู้ใหญ่ (บาท)<input id="ca" type="number" inputmode="numeric" min="0" placeholder="ไม่ทราบให้เว้นว่าง"></label><label for="cch">ค่าเข้าเด็ก (บาท)<input id="cch" type="number" inputmode="numeric" min="0" placeholder="ไม่ทราบให้เว้นว่าง"></label></div>
+<button class="cta" id="cadd">เพิ่มเข้าแผน</button><div id="cl2"></div></details>
 <div class="adv"><h3>อยากไปวันไหน</h3><p>กำหนดเองได้ทีละที่ หรือปล่อยให้ระบบเลือกวันที่เส้นทางลงตัวกว่า</p><div id="dy"></div></div>
 <div class="adv"><div id="res" aria-live="polite"></div><div class="fld lim"><label for="lim">วันอาทิตย์กลับถึงบ้านไม่เกิน</label><select id="lim"><option value="960">16:00</option><option value="1020">17:00</option><option value="1080" selected>18:00</option><option value="1140">19:00</option><option value="1200">20:00</option></select></div><div id="sug"></div></div></div>
 <div id="pre">
@@ -90,6 +103,7 @@ a{color:var(--pool)}button{font:inherit;color:inherit;cursor:pointer}:focus-visi
 .nav{margin-top:6px;display:inline-block}
 @media(max-width:760px){.days{grid-template-columns:minmax(0,1fr)}}
 </style>
+<div class="band tool"><button class="cta" id="edit">สลับลำดับเอง</button><p id="edm" role="status"></p></div>
 <section class="band days" id="days"></section>
 <style>
 .cost{background:var(--soft)}.cost .g{display:grid;grid-template-columns:3fr 2fr;gap:clamp(28px,5vw,64px);margin-top:18px}
@@ -217,13 +231,14 @@ const G=[["น้ำตก",["era","sai","pha","noi"]],["ประวัติ�
 // [นาทีที่ใช้, เปิด, ปิด, คำแนะนำในตาราง]
 const S={era:[170,480,960,"เล่นน้ำชั้นล่าง ใครไหวเดินขึ้นชั้นบน"],sai:[80,480,1020,"ชมน้ำตก เดินสะพานแขวน"],pha:[75,510,960,"โทรถามระดับน้ำก่อน ช่วงนี้อาจแห้ง"],noi:[40,480,1080,"น้ำตกติดถนน แวะง่าย"],bri:[50,360,1110,"เดินบนสะพานและถ่ายรูป"],mus:[70,540,960,"พิพิธภัณฑ์และสุสานทหารอยู่คนละฝั่งถนน"],kra:[60,480,1020,"ทางรถไฟเลียบผา จูงมือเด็ก ถามเวลารถไฟก่อนเดิน"],mal:[95,540,1020,"เมืองจำลองสมัย ร.5 อาหารข้างในยังไม่ยืนยันฮาลาล"],sin:[45,510,990,"ปราสาทหินแบบขอม"],sook:[45,480,1140,"คาเฟ่ฮาลาล มีกาแฟและขนม"],din:[60,630,1200,"ชมวิวริมแม่น้ำ ร้านยังไม่ยืนยันฮาลาล"],mee:[50,510,1080,"วิวทุ่งนา ร้านยังไม่ยืนยันฮาลาล"],wst:[50,510,1080,"วิวรถไฟ อยู่ในบริเวณวัด ยังไม่ยืนยันฮาลาล"],saf:[140,540,1020,"ให้อาหารยีราฟ ดูรอบโชว์ที่หน้าประตู"],sup:[150,510,1050,"ต้องจองรอบก่อน และถามอายุเด็ก"],sky:[50,480,1110,"จุดชมวิวริมแม่น้ำ"],tre:[45,480,1020,"ต้นไม้อายุราวร้อยปี ถ่ายรูปหมู่"],wal:[60,1080,1320,"มีเฉพาะคืนวันเสาร์"]};
 const EAT={krua:[600,1200],zub:[600,1200],daw:[480,1020],befa:[480,900],kit:[540,1080],dada:[480,1080]};
-const FALL=["era","sai","pha","noi"],LY=["era","kit","sook","dada","pha"],LN=["sai","noi","kra","mal","sin"];
-const XY={noi:[14.2417,99.0586],stay:[14.0633,99.4699]};for(const k in P)if(!XY[k]&&/^[\d.,]+$/.test(P[k][1]))XY[k]=P[k][1].split(",").map(Number);
+const FALL=["era","sai","pha","noi"],LY=["era","kit","sook","dada","pha"],LN=["sai","noi","kra","mal","sin"],BASE=[...LY,...LN],own=(o,k)=>Object.prototype.hasOwnProperty.call(o,k);
+const XY={noi:[14.2417,99.0586],stay:[14.0633,99.4699]};for(const k in P)if(!XY[k]&&/^[\d.,]+$/.test(P[k][1]))XY[k]=P[k][1].split(",").map(Number);XY.cem=XY.mus;
 const raw=(a,b)=>{const p=XY[a],q=XY[b];return 1.2*Math.hypot((p[0]-q[0])*111,(p[1]-q[1])*107.7)};
 // สองหุบเขาไม่มีทางตรงที่ยืนยันได้ จึงคิดระยะผ่านตัวเมือง
 const KM=(a,b)=>a===b?0:(LY.includes(a)&&LN.includes(b)||LN.includes(a)&&LY.includes(b))?raw(a,"stay")+raw("stay",b):raw(a,b);
 const five=x=>Math.ceil(x/5)*5,TT=(a,b)=>a===b?0:five(KM(a,b)+6);
-const toHome=k=>["mee","befa","tre"].includes(k)?130:130+Math.max(0,TT(k,"krua")-5);
+const HOMEXY=[14.23,100.57],flyHome=k=>1.2*Math.hypot((XY[k][0]-HOMEXY[0])*111,(XY[k][1]-HOMEXY[1])*107.7);
+const toHome=k=>k[0]==="x"?Math.min(130+Math.max(0,TT(k,"krua")-5),five(flyHome(k)/1.05+10)):["mee","befa","tre"].includes(k)?130:130+Math.max(0,TT(k,"krua")-5);
 function dp(day,pool,lim){
  const can=pool.map(k=>!pin[k]||pin[k]===day);
  const out={},starts=day===1?[["befa",490,530],...(pool.some((k,i)=>can[i]&&FALL.includes(k))?[]:[["befa",570,610],["befa",630,670]])]:[["daw",480,525],["daw",525,570],["daw",570,615],["dada",540,585]],full=pool.some((k,i)=>can[i]&&FALL.includes(k));
@@ -244,10 +259,11 @@ function dp(day,pool,lim){
  }return out}
 const bits=x=>{let c=0;while(x){x&=x-1;c++}return c};
 function solve(sel,lim){
- const pool=sel.filter(k=>k!=="wal"),A=dp(1,pool,lim),B2=dp(2,pool,lim),b2=Object.entries(B2);let best=null;
+ const all=sel.filter(k=>k!=="wal");let pool=all;if(all.length>12){const w=all.find(k=>FALL.includes(k)&&pin[k]!==2);pool=all.filter(k=>k!==w).sort((x,y)=>!!pin[y]-!!pin[x]||(y[0]==="x")-(x[0]==="x")||S[x][0]-S[y][0]).slice(0,w?11:12);if(w)pool.unshift(w)}
+ const A=dp(1,pool,lim),B2=dp(2,pool,lim),b2=Object.entries(B2).map(([n,g])=>[+n,g,bits(+n)]).sort((x,y)=>y[2]-x[2]);let best=null;
  const fm=pool.reduce((x,k,i)=>FALL.includes(k)&&pin[k]!==2?x|1<<i:x,0);
- for(const[m,f]of Object.entries(A)){if(fm&&!(m&fm))continue;for(const[n,g]of b2){if(m&n)continue;const sc=bits(m|n)*1e4-g.sc-f.sc*.8-(+n||pool.length<2||pool.every(k=>pin[k]===1)?0:300)-Math.max(0,bits(m)-2)*80;if(!best||sc>best.sc)best={sc,f,g,mask:m|n}}}
- return best&&{...best,on:Object.fromEntries(pool.map((k,i)=>[k,best.f.m>>i&1?1:best.g.m>>i&1?2:0])),out:pool.filter((k,i)=>!(best.mask>>i&1))}}
+ for(const[m,f]of Object.entries(A).sort((x,y)=>bits(+y[0])-bits(+x[0]))){if(fm&&!(m&fm))continue;const bm=bits(+m);for(const[n,g,bn]of b2){if(best&&bm+bn<best.n)break;if(m&n)continue;const sc=bits(m|n)*1e4-g.sc-f.sc*.8-(+n||pool.length<2||pool.every(k=>pin[k]===1)?0:300)-Math.max(0,bits(m)-2)*80;if(!best||sc>best.sc)best={sc,f,g,mask:m|n,n:bm+bn}}}
+ return best&&{...best,on:Object.fromEntries(pool.map((k,i)=>[k,best.f.m>>i&1?1:best.g.m>>i&1?2:0])),out:all.filter(k=>{const i=pool.indexOf(k);return i<0||!(best.mask>>i&1)})}}
 const hm2=t=>String(Math.floor(t/60)).padStart(2,"0")+":"+String(t%60).padStart(2,"0"),dt=n=>n>=60?Math.floor(n/60)+" ชม."+(n%60?" "+n%60+" นาที":""):n+" นาที";
 const NM={befa:"ร้านเบฟะ",krua:"ครัวมุสลิมฮาลาล",zub:"Zubair Farm",daw:"ดาวุดชา",kit:"Halal Kitchen",dada:"ดาดาโรตีโอ่ง",mus:"พิพิธภัณฑ์ทางรถไฟและสุสานทหาร",sup:"พาย SUP แม่น้ำแคว"},nm=k=>NM[k]||P[k][0];
 function rows(f,day,wal){
@@ -259,7 +275,34 @@ function rows(f,day,wal){
  if(day===1){const g=TT(f.last,"zub");add(f.end,"zub","มื้อเย็น Zubair Farm","ร้านปิด 20:00",1,g);let e=f.end+60;if(wal){add(e+10,"wal",nm("wal"),S.wal[3],0,10);e+=70;add(e+15,"stay","กลับถึงที่พัก","",0,15,1)}else add(e+15,"stay","กลับถึงที่พัก","",0,15,1)}
  else add(f.end,"home","ถึงบ้าน","",0,toHome(f.last),1);
  return R.map((x,i)=>{const n=R[i+1],lv=n&&!x.stay?"ออก "+hm2(n.t-n.go):"";return[hm2(x.t),x.k,x.title,[x.d,lv].filter(Boolean).join(" "),x.food,n&&n.go?dt(n.go):""]})}
-const go=k=>"https://www.google.com/maps/search/?api=1&query="+encodeURIComponent(P[k][1]);
+const go=k=>cus[k]&&cus[k].u?(cus[k].u[0]==="g"?"https://goo.gl/maps/":"https://maps.app.goo.gl/")+cus[k].u.slice(1):"https://www.google.com/maps/search/?api=1&query="+encodeURIComponent(P[k][1]);
+// ---- ที่ที่ผู้ใช้เพิ่มเอง: {t:"p"|"e", n, la, lo, ap:ตำแหน่งโดยประมาณ, d, o, c, a, h, u}
+const cus={};G.push(["ที่เพิ่มเอง",[]]);const MINE=G[G.length-1][1];
+const clean=(x,n=60)=>String(x??"").replace(/[<>&"'`|\n\r]/g," ").replace(/\s+/g," ").trim().slice(0,n),lim2=(x,a,b,d)=>{x=Math.round(+x);return isFinite(x)?Math.min(b,Math.max(a,x)):d};
+function reg(k,q){const la=+q.la,lo=+q.lo;if(!(la>5&&la<21&&lo>97&&lo<106))return false;const n=clean(q.n);if(!n)return false;
+ const z=cus[k]={t:q.t==="e"?"e":"p",n,la,lo,ap:q.ap?1:0,d:lim2(q.d,10,480,60),o:lim2(q.o,0,1439,480),c:lim2(q.c,1,1440,1080),a:q.a===""||q.a==null?"":lim2(q.a,0,99999,0),h:q.h===""||q.h==null?"":lim2(q.h,0,99999,0),u:/^[ag][\w-]{4,40}$/.test(q.u||"")?q.u:""};
+ if(z.c<=z.o)z.c=1440;P[k]=[n,z.ap?n+" กาญจนบุรี":la+","+lo];XY[k]=[la,lo];
+ let nb=null,m=15;for(const b of BASE){const w=raw(k,b)/1.2;if(w<m){m=w;nb=b}}if(nb)(LY.includes(nb)?LY:LN).push(k);
+ if(z.t==="e")EAT[k]=[z.o,z.c];else{MINE.push(k);S[k]=[z.d,z.o,z.c,"ที่ที่เพิ่มเอง"+(z.ap?" ตำแหน่งโดยประมาณ":"")];FEE[k]=z.a===""?{u:"ค่าเข้า "+n}:z.a===0&&!z.h?{free:"ไม่มีค่าเข้า (ตามที่กรอก)"}:{a:z.a,c:z.h===""?z.a:z.h,x:"ราคาตามที่กรอกเอง"}}
+ return true}
+function unreg(k){delete cus[k];for(const o of[P,XY,S,FEE,EAT])delete o[k];for(const l of[LY,LN,MINE]){const i=l.indexOf(k);if(i>=0)l.splice(i,1)}}
+// ข้อความ -> ตัวอักษรและเลขล้วน เพื่อใส่ในลิงก์ (ตัวไทยใช้ 1 ไบต์)
+const pack=t=>{const b=[];for(const ch of t){const c=ch.codePointAt(0);if(c<0x7f&&c!==1)b.push(c);else if(c>=0xe00&&c<0xe80)b.push(c-0xe00+128);else{const e=new TextEncoder().encode(ch);b.push(1,e.length,...e)}}return btoa(String.fromCharCode(...b)).replace(/=+$/,"").replace(/Z/g,"Z0").replace(/\+/g,"Z1").replace(/\//g,"Z2")};
+const unpack=t=>{const s=atob(t.replace(/Z([012])/g,(m,x)=>"Z+/"[x]));let o="";for(let i=0;i<s.length;i++){const c=s.charCodeAt(i);if(c===1){const n=s.charCodeAt(++i);o+=new TextDecoder().decode(Uint8Array.from(s.slice(i+1,i+1+n),x=>x.charCodeAt(0)));i+=n}else o+=c>=128?String.fromCharCode(c-128+0xe00):s[i]}return o};
+const packC=()=>{const k=Object.keys(cus);return k.length?["C"+pack(k.map(x=>{const q=cus[x];return[x,q.t,q.n,q.la.toFixed(5),q.lo.toFixed(5),q.ap,q.d,q.o,q.c,q.a,q.h,q.u].join("|")}).join("\n"))]:[]};
+const unpackC=t=>{for(const l of unpack(t).split("\n").slice(0,12)){const[k,ty,n,la,lo,ap,d,o,c,a2,h,u]=l.split("|");if(/^x[a-z]$/.test(k))reg(k,{t:ty,n,la,lo,ap:+ap,d,o,c,a:a2,h,u})}};
+// ---- อ่านข้อมูลจาก Google Maps
+const OL="23456789CFGHJMPQRVWX";
+function plus(c){c=c.toUpperCase();const p=c.indexOf("+"),rl=[14.04,99.5];let f=c.replace("+","");if(p<8){const q=[(rl[0]+90)/20|0,(rl[0]+90)%20|0,(rl[1]+180)/20|0,(rl[1]+180)%20|0];f=(OL[q[0]]+OL[q[2]]+OL[q[1]]+OL[q[3]]).slice(0,8-p)+f}
+ let la=-90,lo=-180,r=20;for(let i=0;i<Math.min(10,f.length);i+=2){la+=OL.indexOf(f[i])*r;lo+=OL.indexOf(f[i+1])*r;if(i<8)r/=20}la+=r/2;lo+=r/2;
+ if(p<8){const s=p===4?1:p===6?.05:20;if(la-rl[0]>s/2)la-=s;else if(rl[0]-la>s/2)la+=s;if(lo-rl[1]>s/2)lo-=s;else if(rl[1]-lo>s/2)lo+=s}return[la,lo]}
+function gmap(t){const o={n:"",u:""};let x=t;try{x=decodeURIComponent(t.replace(/\+(?=[^\s]*)/g,m=>m))}catch{}
+ let m=x.match(/!3d(-?\d+\.\d+)!4d(-?\d+\.\d+)/)||x.match(/[?&](?:q|query|ll|destination|daddr)=(-?\d+\.\d+),\s*\+?(-?\d+\.\d+)/)||x.match(/\/(?:search|place)\/(-?\d+\.\d+),\s*\+?(-?\d+\.\d+)/)||x.match(/@(-?\d+\.\d+),(-?\d+\.\d+)/)||x.match(/(?:^|[\s(])(-?\d{1,2}\.\d{3,})\s*,\s*(-?\d{2,3}\.\d{3,})/);
+ if(m)o.p=[+m[1],+m[2]];else if(m=x.match(/(\d{1,2})°\s*(\d{1,2})['′]\s*([\d.]+)["″]\s*N[\s,+]*(\d{2,3})°\s*(\d{1,2})['′]\s*([\d.]+)["″]\s*E/i))o.p=[+m[1]+m[2]/60+m[3]/3600,+m[4]+m[5]/60+m[6]/3600];
+ else if(m=x.match(/(?:^|[\s,/])((?:[23456789CFGHJMPQRVWX]{2}){2,4}\+[23456789CFGHJMPQRVWX]{2,3})(?![\w])/i))o.p=plus(m[1]);
+ if(m=t.match(/maps\.app\.goo\.gl\/([\w-]+)/))o.u="a"+m[1];else if(m=t.match(/goo\.gl\/maps\/([\w-]+)/))o.u="g"+m[1];
+ if(m=t.match(/\/place\/([^/@?]+)/)){let q=m[1].replace(/\+/g," ");try{q=decodeURIComponent(q)}catch{}o.n=q}else o.n=(t.split("\n").map(l=>l.replace(/https?:\/\/\S+/g,"").trim()).filter(Boolean)[0]||"");
+ if(/^[-\d.,\s°'"′″NE()]+$/.test(o.n)||/^[2-9CFGHJMPQRVWX]{4,8}\+[2-9CFGHJMPQRVWX]{2,3}(\s|$)/i.test(o.n.trim()))o.n="";o.n=clean(o.n);o.link=/https?:/.test(t);return o}
 const nav=t=>{const k=t.map(x=>x[1]).filter((x,i,l)=>x!==l[i-1]).map(x=>P[x][1]);return"https://www.google.com/maps/dir/?api=1&travelmode=driving&origin="+encodeURIComponent(k[0])+"&destination="+encodeURIComponent(k.at(-1))+"&waypoints="+encodeURIComponent(k.slice(1,-1).join("|"))};
 const opts=(o,s)=>Object.entries(o).map(([k,v])=>`<button data-k="${k}" aria-pressed="${k===s}"><b>${v.n}</b><span>${v.s}</span></button>`).join("");
 const Bt=x=>Math.round(x).toLocaleString("en-US");
@@ -275,15 +318,46 @@ function price(x,seen){const k=x[1],w=FEE[k];
  return[s,`ค่าเข้ารวม ${Bt(s)} บาท`,`ผู้ใหญ่ ${w.a} เด็ก ${w.c} บาท${w.car?" รถคันละ 30":""}${x[6]?` (คิดผู้ใหญ่ ${n[0]}${n[1]?" เด็ก 1":""})`:""}${w.x?" · "+w.x:""}`,"tk"]}
 function priced(){const seen=new Set,p=cur();return p.map(d=>{const q=d.t.map(x=>price(x,seen));return{...d,q,tk:q.reduce((s,z)=>s+(z&&z[3]==="tk"?z[0]:0),0),ml:q.reduce((s,z)=>s+(z&&z[3]==="meal"?z[0]:0),0)}})}
 const done=new Set,dk=(t,x)=>[t[0]==="เ"?1:2,x[1],x[2].startsWith("กลับ")?"b":x[4]?"m"+x[2].slice(5,8):""].join("");
-const day=(t,d)=>`<article><header><h2>${t}</h2><p>${d.n}<br>ค่าเข้า ${Bt(d.tk)} บาท · อาหารราว ${Bt(d.ml)} บาท</p></header><ol class="t">${d.t.map((x,i)=>`<li class="${x[4]?"food":""}${done.has(dk(t,x))?" done":""}"><time>${x[0]}</time><div>${x[6]?`<span class="car">รถคัน ${x[6]}</span>`:""}<h3>${x[2]}</h3>${x[3]?`<p>${x[3]}</p>`:""}${d.q[i]?`<p class="fee ${/tk|toll|room/.test(d.q[i][3])?"pay":d.q[i][3]==="free"?"free":""}">${d.q[i][1]}${d.q[i][2]?`<em>${d.q[i][2]}</em>`:""}</p>`:""}<label class="ck"><input type="checkbox" data-dk="${dk(t,x)}"${done.has(dk(t,x))?" checked":""}>เสร็จแล้ว</label><a href="${go(x[1])}" target="_blank" rel="noopener">เปิดแผนที่</a>${x[5]?`<small>ขับต่อราว ${x[5]}</small>`:""}</div></li>`).join("")}</ol><div class="navs">${(d.t.some(x=>x[6])?["A","B"]:[""]).map(q=>`<a class="cta alt nav" href="${nav(d.t.filter(x=>!x[6]||x[6]===q))}" target="_blank" rel="noopener">${q?"นำทางรถคัน "+q:"นำทางทั้งวันใน Google Maps"}</a>`).join("")}</div></article>`;
+const day=(t,d)=>`<article><header><h2>${t}</h2><p>${d.n}<br>ค่าเข้า ${Bt(d.tk)} บาท · อาหารราว ${Bt(d.ml)} บาท</p></header>${edit&&ord?`<div class="st"><label for="st${t[0]==="เ"?1:2}">${t[0]==="เ"?"ออกจากบ้าน":"ออกจากที่พัก"}</label><input type="time" id="st${t[0]==="เ"?1:2}" data-st="${t[0]==="เ"?1:2}" value="${hm2(ord[t[0]==="เ"?1:2].s)}"></div>`:""}<ol class="t">${d.t.map((x,i)=>`<li class="${x[4]?"food":""}${done.has(dk(t,x))?" done":""}"><time>${x[0]}</time><div>${x[6]?`<span class="car">รถคัน ${x[6]}</span>`:""}<h3>${x[2]}</h3>${ctl(t,x)}${x[3]?`<p>${x[3]}</p>`:""}${d.q[i]?`<p class="fee ${/tk|toll|room/.test(d.q[i][3])?"pay":d.q[i][3]==="free"?"free":""}">${d.q[i][1]}${d.q[i][2]?`<em>${d.q[i][2]}</em>`:""}</p>`:""}<label class="ck"><input type="checkbox" data-dk="${dk(t,x)}"${done.has(dk(t,x))?" checked":""}>เสร็จแล้ว</label><a href="${go(x[1])}" target="_blank" rel="noopener">เปิดแผนที่</a>${x[5]?`<small>ขับต่อราว ${x[5]}</small>`:""}</div></li>`).join("")}</ol><div class="navs">${(d.t.some(x=>x[6])?["A","B"]:[""]).map(q=>`<a class="cta alt nav" href="${nav(d.t.filter(x=>!x[6]||x[6]===q))}" target="_blank" rel="noopener">${q?"นำทางรถคัน "+q:"นำทางทั้งวันใน Google Maps"}</a>`).join("")}</div></article>`;
 const DEF=["era","sky","saf","bri"];
-const cur=()=>mode==="pre"||!plan?[{...d1(),n:D1[a].n+" + "+E[v].n},D2[b]]:[{n:"แผนที่เลือกเอง",t:rows(plan.f,1,pk.has("wal"))},{n:"ถึงบ้านราว "+hm2(plan.g.end),t:rows(plan.g,2)}];
+let ord=null,edit=false;
+const isM=q=>q[0]==="M",restK=(q,last)=>q==="Mbox"?last:q.slice(1),okTok=q=>q==="stay"||(isM(q)?q==="Mbox"||own(EAT,q.slice(1)):own(S,q));
+function sim(day,o=ord){
+ const R=[],W=[],end=day===1?"stay":"home";let last=day===1?"home":"stay",t=o[day].s,meal=0,km=0,idle=0,first=true;
+ const leg=(x,y)=>x==="home"?toHome(y):y==="home"?toHome(x):TT(x,y),lk=(x,y)=>x==="home"||y==="home"?(k=>k[0]==="x"?Math.min(150+KM(k,"krua"),flyHome(k)):150+KM(k,"krua"))(x==="home"?y:x):KM(x,y);
+ const L=[{k:last,t,title:day===1?"ออกจากบ้าน":"เช็กเอาต์",d:day===1?"ใช้วงแหวนแล้วต่อมอเตอร์เวย์ M81":"",food:0,i:-1,go:0}];
+ o[day].q.forEach((q,i)=>{const m=isM(q),k=m?restK(q,last):q,g=q==="Mbox"?0:leg(last,k);km+=q==="Mbox"?0:lk(last,k);const arr=t+g;let st=arr,dur,title,d="",cl=1440,op=0;
+  if(m){meal++;const nth=day===1?["เช้า","เที่ยง","เย็น"][meal-1]||"เพิ่ม":["เช้า","เที่ยง"][meal-1]||"เพิ่ม",h=q==="Mbox"?[0,1440]:EAT[k];op=Math.max(h[0],nth==="เที่ยง"?660:nth==="เย็น"?1080:0);cl=h[1];dur=nth==="เช้า"?(day===1?40:45):nth==="เย็น"?60:50;title="มื้อ"+nth+" "+(q==="Mbox"?"ข้าวกล่องฮาลาล":nm(k));if(q==="Mbox")d="กินที่จุดก่อนหน้า ซื้อจากร้านมื้อเช้า"}
+  else if(k==="stay"){op=840;dur=45;title="เช็กอินที่พัก";d="พัก เปลี่ยนเสื้อผ้า เดินเล่นในฟาร์ม"}
+  else{const h=S[k];dur=h[0];op=h[1];cl=h[2];title=nm(k);d=h[3]}
+  st=Math.max(arr,op);let w="";if(st>arr)idle+=st-arr;if(st+dur>cl)w=st>=cl?"ถึงหลังเวลาปิด "+hm2(cl):"เวลาไม่พอ ปิด "+hm2(cl);else if(st-arr>60)w="ต้องรอเปิดหรือรอเวลาราว "+dt(five(st-arr));if(k==="wal"&&day===2)w="ถนนคนเดินมีเฉพาะคืนวันเสาร์";
+  if(w)W.push(title+": "+w);L.push({k,t:st,title,d,food:m?1:0,i,go:g,w,q});t=st+dur;last=k});
+ if(!(day===1&&last==="stay"&&o[day].q.length)){const g=leg(last,end);km+=lk(last,end);t+=g;L.push({k:end,t,title:day===1?"กลับถึงที่พัก":"ถึงบ้าน",d:"",food:0,i:-1,go:g})}
+ const rows=L.map((x,i)=>{const n=L[i+1],lv=n&&i?"ออก "+hm2((n.t-n.go)%1440):"";return[hm2(x.t%1440),x.k,x.title,[x.d,lv].filter(Boolean).join(" "),x.food,n&&n.go?dt(n.go):"",undefined,x.i,x.w||"",x.q]});
+ return{rows,km,end:t,W,idle}}
+const cost2=o=>[1,2].reduce((s,d)=>{const z=sim(d,o);return s+z.km+z.idle*.5+z.W.length*300+Math.max(0,z.end-(d===1?1290:lim))*2},0);
+function slot(k,days){let best=null;for(const d of days)for(let i=Math.min(1,ord[d].q.length);i<=ord[d].q.length;i++){const o={1:{s:ord[1].s,q:[...ord[1].q]},2:{s:ord[2].s,q:[...ord[2].q]}};o[d].q.splice(i,0,k);const c=cost2(o);if(!best||c<best.c)best={c,o}}if(best)ord=best.o}
+const drop=k=>{for(const d of[1,2])ord[d].q=ord[d].q.filter(q=>q!==k)},dayOf=k=>ord[1].q.includes(k)?1:ord[2].q.includes(k)?2:0;
+// เปลี่ยนตารางปัจจุบันให้เป็นลำดับที่แก้เองได้
+function freeze(){const c=cur(),seen=new Set,o={};c.forEach((d,i)=>{const T=d.t,q=[];T.forEach((x,j)=>{if(!j||j===T.length-1)return;let k=x[1];if(x[4])q.push(x[2].includes("ข้าวกล่อง")?"Mbox":"M"+k);else if(k==="stay"){if(!q.includes("stay"))q.push("stay")}else if(own(S,k)&&!seen.has(k)){seen.add(k);q.push(k)}});const[h,m]=T[0][0].split(":");o[i+1]={s:+h*60+ +m,q}});
+ if(mode==="pre"){pk=new Set(seen);pin={}}else seen.forEach(k=>pk.add(k));mode="my";ord=o}
+const ctl=(t,x)=>{if(!edit||!ord||x[7]===undefined||x[7]<0)return x[8]?`<p class="warn">${x[8]}</p>`:"";const d=t[0]==="เ"?1:2,i=x[7],n=ord[d].q.length,q=x[9];
+ return(x[8]?`<p class="warn">${x[8]}</p>`:"")+`<div class="ed"><button data-mv="-1" data-d="${d}" data-i="${i}" ${i?"":"disabled"} aria-label="เลื่อน ${x[2]} ขึ้น">↑ ขึ้น</button><button data-mv="1" data-d="${d}" data-i="${i}" ${i<n-1?"":"disabled"} aria-label="เลื่อน ${x[2]} ลง">↓ ลง</button>${isM(q)?`<select data-rs="${i}" data-d="${d}" aria-label="เปลี่ยนร้าน${x[2]}">${Object.keys(EAT).map(k=>`<option value="M${k}"${q==="M"+k?" selected":""}>${nm(k)}</option>`).join("")}<option value="Mbox"${q==="Mbox"?" selected":""}>ข้าวกล่องที่ซื้อไว้</option></select>`:q==="stay"?"":`${q==="wal"?"":`<button data-day="${3-d}" data-k2="${q}">ย้ายไปวัน${d===1?"อาทิตย์":"เสาร์"}</button>`}<button data-rm="${q}">เอาออก</button>`}</div>`};
+const manual=()=>mode==="my"&&ord;
+const cur=()=>manual()?[1,2].map(d=>{const z=sim(d);return{n:d===1?"จัดลำดับเอง กลับที่พักราว "+hm2(z.end%1440):"จัดลำดับเอง ถึงบ้านราว "+hm2(z.end%1440),t:z.rows}}):mode==="pre"||!plan?[{...d1(),n:D1[a].n+" + "+E[v].n},D2[b]]:[{n:"แผนที่เลือกเอง",t:rows(plan.f,1,pk.has("wal"))},{n:"ถึงบ้านราว "+hm2(plan.g.end),t:rows(plan.g,2)}];
 const list=()=>G.flatMap(g=>g[1]).filter(k=>pk.has(k));
 const tag=k=>{const f=FEE[k];return(f.a!==undefined?`${f.a} บาท เด็ก ${f.c}`:f.free||(f.buy?"จ่ายตามที่สั่ง":"ยังไม่ทราบราคา"))+" · ราว "+dt(S[k][0])};
+function mineManual(){
+ const sel=list(),w=[1,2].flatMap(d=>sim(d).W),e=sim(2).end,off=sel.filter(k=>!dayOf(k));pills();
+ $("dy").innerHTML=sel.map(k=>{const o=dayOf(k);if(k==="wal")return`<div class="dr"><div><b>${nm(k)}</b><small>มีเฉพาะคืนวันเสาร์</small></div></div>`;return`<div class="dr"><div><b>${nm(k)}</b><small class="${o?"":"bad"}">${o?"อยู่ในตารางวัน"+["","เสาร์","อาทิตย์"][o]:"ยังไม่อยู่ในตาราง เลือกวันเพื่อใส่"}</small></div><div class="d3" role="group" aria-label="วันที่ไป ${nm(k)}">${["เสาร์","อาทิตย์"].map((t,i)=>`<button data-p="${k}" data-v="${i+1}" aria-pressed="${o===i+1}">${t}</button>`).join("")}</div></div>`}).join("")||"<p>ยังไม่ได้เลือกสถานที่</p>";
+ $("res").innerHTML=`<h3>จัดลำดับเอง ${sel.length-off.length} ที่ ถึงบ้านราว ${hm2(e%1440)}</h3>`+(e>lim?`<p class="bad">ช้ากว่าเวลากลับที่ตั้งไว้ ${dt(e-lim)}</p>`:"")+(w.length?`<p class="bad">จุดที่ควรแก้</p><ul>${w.map(x=>`<li>${x}</li>`).join("")}</ul>`:"<p>เวลาเปิดปิดลงตัวทุกจุด</p>")+`<p><button class="lk" data-auto="1">ให้ระบบจัดลำดับใหม่ทั้งหมด</button></p>`;
+ $("sug").innerHTML=`<p>ติ๊กที่เพิ่มได้ ระบบจะแทรกในช่วงที่ขับรถน้อยที่สุดให้</p><p><button class="lk" data-def="1">ใช้ชุดที่ระบบแนะนำ</button> <button class="lk" data-clr="1">ล้างที่เลือก</button></p>`}
+function pills(){$("pl").className="pl";$("pl").innerHTML=G.filter(g=>g[1].length).map(g=>`<h3>${g[0]}</h3><div class="opts">${g[1].map(k=>`<button data-k="${k}" aria-pressed="${pk.has(k)}"><b>${nm(k)}</b><span>${tag(k)}</span></button>`).join("")}</div>`).join("");
+ $("cl2").innerHTML=Object.entries(cus).map(([k,q])=>`<div class="dr"><div><b>${q.n}</b><small>${q.t==="e"?"ร้านอาหาร เลือกได้ในช่องร้านของแต่ละมื้อตอนสลับลำดับ":"ที่เที่ยว"}${q.ap?" ตำแหน่งโดยประมาณ":""}</small></div><button class="lk" data-del="${k}">ลบ</button></div>`).join("")}
 function mine(){
+ if(ord)return mineManual();
  let sel=list(),auto="";if(!sel.some(k=>FALL.includes(k))){sel=["era",...sel];auto="ยังไม่ได้เลือกน้ำตก ระบบใส่เอราวัณให้ เพราะอยากเริ่มวันแรกที่น้ำตก"}
- plan=solve(sel,lim);const all=sel.length,miss=plan?plan.out:[];
- $("pl").className="pl";$("pl").innerHTML=G.map(g=>`<h3>${g[0]}</h3><div class="opts">${g[1].map(k=>`<button data-k="${k}" aria-pressed="${pk.has(k)}"><b>${nm(k)}</b><span>${tag(k)}</span></button>`).join("")}</div>`).join("");
+ plan=solve(sel,lim);const all=sel.length,miss=plan?plan.out:[];pills();
  const dn=["","เสาร์","อาทิตย์"];
  $("dy").innerHTML=sel.map(k=>{if(k==="wal")return`<div class="dr"><div><b>${nm(k)}</b><small>มีเฉพาะคืนวันเสาร์</small></div></div>`;const o=plan&&plan.on[k],q=pin[k]||0;return`<div class="dr"><div><b>${nm(k)}</b><small class="${o?"":"bad"}">${!o?"ยังจัดไม่ลง":q?"ไปวัน"+dn[o]+"ตามที่เลือก":"ระบบจัดไว้วัน"+dn[o]}</small></div><div class="d3" role="group" aria-label="วันที่ไป ${nm(k)}">${["ให้ระบบจัด","เสาร์","อาทิตย์"].map((t,i)=>`<button data-p="${k}" data-v="${i}" aria-pressed="${q===i}">${t}</button>`).join("")}</div></div>`}).join("");
  const fs=sel.filter(k=>FALL.includes(k));if(!auto&&fs.every(k=>pin[k]===2))auto="วันเสาร์ไม่มีน้ำตก เพราะเลือกน้ำตกไว้วันอาทิตย์ทั้งหมด";
@@ -301,7 +375,8 @@ function mine(){
 }
 function draw(){
  $("my").hidden=mode!=="my";$("pre").hidden=mode!=="pre";document.querySelectorAll("#seg button").forEach(e=>e.setAttribute("aria-pressed",e.dataset.m===mode));
- $("lim").value=lim;if(mode==="my")mine();
+ $("lim").value=lim;if(mode==="my")mine();else pills();
+ $("edit").textContent=mode==="pre"?"นำแผนนี้ไปสลับลำดับเอง":edit&&ord?"เสร็จแล้ว ซ่อนปุ่มสลับ":"สลับลำดับเอง";$("edm").textContent=edit&&ord?"แตะขึ้นหรือลงเพื่อสลับ เวลาและค่าใช้จ่ายจะคำนวณใหม่ทันที":ord&&mode==="my"?"ตารางนี้จัดลำดับเองไว้":"สลับจุดแวะ เปลี่ยนร้านแต่ละมื้อ หรือแก้เวลาออกได้";
  $("o1").innerHTML=opts(D1,a);$("o3").innerHTML=opts(E,v);
  const ok=Object.entries(D2).filter(([,d])=>!d.x.some(z=>no.has(z)));if(!ok.some(([k])=>k===b))b=ok[0][0];
  $("o2").innerHTML=opts(Object.fromEntries(ok),b);
@@ -309,7 +384,7 @@ function draw(){
  if(ready)money();
 }
 const URL0=location.href.split("#")[0],KEY="kan-plan";
-const sMy=()=>["my",lim/60,...list().map(k=>k+(pin[k]||""))].join("-"),sPre=()=>[a,v,b].join("-"),now=()=>mode==="pre"?sPre():sMy();
+const sMy=()=>["my",lim/60,...list().map(k=>k+(pin[k]||"")),...packC(),...(ord?[1,2].flatMap(d=>["o"+d,"t"+ord[d].s,...ord[d].q]):[])].join("-"),sPre=()=>[a,v,b].join("-"),now=()=>mode==="pre"?sPre():sMy();
 const shot=()=>({mode,my:sMy(),pre:sPre(),no:[...no]});let src="",last=null;const past=[];
 const keep=()=>{try{localStorage.setItem(KEY,JSON.stringify({...shot(),src,done:[...done]}))}catch{}};
 const tag2=()=>{if(last&&JSON.stringify(last)!==JSON.stringify(shot())){past.push(last);if(past.length>50)past.shift()}last=shot();$("undo").disabled=!past.length;$("lnk").hidden=true;keep();try{history.replaceState(null,"","#"+now())}catch{}};
@@ -318,11 +393,20 @@ $("undo").addEventListener("click",()=>{const o=past.pop();if(!o)return;put(o);l
 $("copy").addEventListener("click",async()=>{const u=URL0+"#"+now();try{await navigator.clipboard.writeText(u);$("msg").textContent="คัดลอกลิงก์แล้ว คนที่เปิดจะเห็นแผนเดียวกันนี้"}catch{$("lnk").value=u;$("lnk").hidden=false;$("lnk").select();$("msg").textContent="แตะค้างที่ลิงก์เพื่อคัดลอก"}});
 $("days").addEventListener("change",e=>{const k=e.target.dataset.dk;if(!k)return;e.target.checked?done.add(k):done.delete(k);e.target.closest("li").classList.toggle("done",e.target.checked);keep()});
 $("seg").addEventListener("click",e=>{const m=e.target.dataset.m;if(m){mode=m;tag2();draw()}});
-$("my").addEventListener("click",e=>{const n=e.target.closest("button");if(!n)return;const d=n.dataset;if(d.p){const c=+d.v;c?pin[d.p]=c:delete pin[d.p];if(!pk.has(d.p))pk.add(d.p)}else if(d.un)d.un.split(",").forEach(k=>delete pin[k]);else if(d.k){if(pk.has(d.k)){pk.delete(d.k);delete pin[d.k]}else pk.add(d.k)}else if(d.add)pk.add(d.add);else if(d.lim)lim=+d.lim;else if(d.def){pk=new Set(DEF);pin={}}else if(d.clr){pk=new Set;pin={}}tag2();draw();if(d.k)$("pl").querySelector(`[data-k=${d.k}]`).focus({preventScroll:true});if(d.p)$("dy").querySelector(`[data-p=${d.p}][data-v="${d.v}"]`)?.focus({preventScroll:true})});
+$("my").addEventListener("click",e=>{const n=e.target.closest("button");if(!n)return;const d=n.dataset;if(n.id==="cadd")return;
+ if(d.auto){ord=null;edit=false}else if(d.del){const k=d.del;pk.delete(k);delete pin[k];if(ord){for(const e of[1,2])ord[e].q=ord[e].q.filter(q=>q!==k).map(q=>q==="M"+k?"Mkrua":q)}unreg(k)}
+ else if(ord&&d.p){const c=+d.v;pk.add(d.p);if(dayOf(d.p)!==c){drop(d.p);slot(d.p,[c])}pin[d.p]=c}
+ else if(ord&&d.k){if(pk.has(d.k)){pk.delete(d.k);delete pin[d.k];drop(d.k)}else{pk.add(d.k);slot(d.k,d.k==="wal"?[1]:[1,2])}}
+ else if(d.p){const c=+d.v;c?pin[d.p]=c:delete pin[d.p];if(!pk.has(d.p))pk.add(d.p)}else if(d.un)d.un.split(",").forEach(k=>delete pin[k]);else if(d.k){if(pk.has(d.k)){pk.delete(d.k);delete pin[d.k]}else pk.add(d.k)}else if(d.add)pk.add(d.add);else if(d.lim)lim=+d.lim;else if(d.def){pk=new Set(DEF);pin={};ord=null;edit=false}else if(d.clr){pk=new Set;pin={};ord=null;edit=false}tag2();draw();if(d.k)$("pl").querySelector(`[data-k=${d.k}]`)?.focus({preventScroll:true});if(d.p)$("dy").querySelector(`[data-p=${d.p}][data-v="${d.v}"]`)?.focus({preventScroll:true})});
 $("lim").addEventListener("change",e=>{lim=+e.target.value;tag2();draw()});
 const pick=(id,f)=>$(id).addEventListener("click",e=>{const n=e.target.closest("button");if(!n)return;f(n.dataset.k);tag2();draw();$(id).querySelector(`[data-k=${n.dataset.k}]`).focus({preventScroll:true})});
 pick("o1",k=>a=k);pick("o2",k=>b=k);pick("o3",k=>v=k);pick("no",k=>{no.has(k)?no.delete(k):no.add(k)});
-const load=q0=>{const h=q0.split("-"),x=h[0],y=h.at(-1);if(x==="my"){mode="my";if(h[1]>=16&&h[1]<=20)lim=+h[1]*60;pin={};pk=new Set;for(const q of h.slice(2)){const m=q.match(/^([a-z]+)([12]?)$/);if(m&&S[m[1]]){pk.add(m[1]);if(m[2]&&m[1]!=="wal")pin[m[1]]=+m[2]}}}else if(D1[x]&&D2[y]){mode="pre";a=x;b=y;if(E[h[1]])v=h[1]}};
+const load=q0=>{const h=String(q0).split("-"),x=h[0],y=h.at(-1);if(x==="my"){mode="my";if(h[1]>=16&&h[1]<=20)lim=+h[1]*60;pin={};pk=new Set;ord=null;Object.keys(cus).forEach(unreg);
+  const C=h.find(q=>q[0]==="C");if(C)try{unpackC(C.slice(1))}catch{}
+  let o=null,dd=0;for(const q of h.slice(2)){const p=q.match(/^o([12])$/);if(p){dd=+p[1];o=o||{1:{s:360,q:[]},2:{s:465,q:[]}};continue}
+   if(dd){if(/^t\d{1,4}$/.test(q))o[dd].s=Math.min(1439,+q.slice(1));else if(okTok(q)&&(isM(q)||!o[1].q.includes(q)&&!o[2].q.includes(q))&&o[dd].q.length<30)o[dd].q.push(q);continue}
+   const m=q.match(/^([a-z]+)([12]?)$/);if(m&&own(S,m[1])){pk.add(m[1]);if(m[2]&&m[1]!=="wal")pin[m[1]]=+m[2]}}
+  if(o){ord=o;for(const e of[1,2])o[e].q.forEach(q=>{if(own(S,q))pk.add(q)})}else edit=false}else if(own(D1,x)&&own(D2,y)){mode="pre";a=x;b=y;if(own(E,h[1]))v=h[1]}};
 const valid=h=>/^(my-|[a-z]+-[a-z]+)/.test(h);
 const read=e=>{const h=location.hash.slice(1);let o=null;try{o=JSON.parse(localStorage.getItem(KEY)||"null")}catch{}
  if(o&&!e)(o.done||[]).forEach(k=>done.add(k));
@@ -335,7 +419,7 @@ $("cmp").innerHTML=Object.values(D1).map(v=>`<div class="row"><b>${v.n}</b><div>
 const shop=l=>l.map(k=>{const p=P[k];return`<div class="r"><h3><a href="${go(k)}" target="_blank" rel="noopener">${p[0]}</a></h3><p>${p[2]} · ${p[3]} · โทร ${p[4]}</p><small>${p[5]}</small></div>`}).join("");
 $("eat").innerHTML=shop(["befa","kit","sook","dada","zub","daw","krua"]);$("cafe").innerHTML=shop(["din","mee","wst"]);
 const K1={erawan:290,saiyok:365,phalad:255},KE={sky:25,full:30,walk:25,river:25,rest:20},K2={safari:235,split:200,history:175,mallika:250,sup:175,train:270,view:185,cafe:240,tree:185};
-const kms=()=>mode==="pre"||!plan?K1[a]+KE[v]+K2[b]:Math.round((145+plan.f.km+KM(plan.f.last,"zub")+12+(pk.has("wal")?6:0)+10+(plan.g.st[0]==="dada"?35:0)+plan.g.km+150+KM(plan.g.last,"krua"))/5)*5;
+const kms=()=>manual()?Math.round((sim(1).km+sim(2).km)/5)*5:mode==="pre"||!plan?K1[a]+KE[v]+K2[b]:Math.round((145+plan.f.km+KM(plan.f.last,"zub")+12+(pk.has("wal")?6:0)+10+(plan.g.st[0]==="dada"?35:0)+plan.g.km+150+KM(plan.g.last,"krua"))/5)*5;
 const F=[["room","ค่าที่พักรวมทุกห้อง","ดูจากใบจอง","",1],["meal","ค่าอาหารต่อคนต่อมื้อ","ตั้งไว้เป็นตัวอย่าง รีวิวบอกจานเดียวราว 45–75 บาท",100,1],["kpl","รถวิ่งได้กี่ กม./ลิตร","ตั้งไว้เป็นตัวอย่าง ใช้ค่าจริงของรถ",14,.1],["gas","ราคาน้ำมันต่อลิตร","แก๊สโซฮอล์ 95 วันที่ 25 ธ.ค.",38.19,.01],["etc","คาเฟ่ ของฝาก เงินสำรอง","รวมทั้งกลุ่ม","",1],["n","หารกี่คน","",8,1]];
 let val=Object.fromEntries(F.map(f=>[f[0],String(f[3])]));try{Object.assign(val,JSON.parse(localStorage.getItem("kan-cost")||"{}"))}catch{}
 $("flds").innerHTML=F.map(f=>`<div class="fld"><label for="f-${f[0]}">${f[1]}${f[2]?`<small>${f[2]}</small>`:""}</label><input id="f-${f[0]}" type="number" inputmode="decimal" min="0" step="${f[4]}" placeholder="ใส่เลข"></div>`).join("");
@@ -374,6 +458,23 @@ $("xcopy").addEventListener("click",async()=>{code();try{await navigator.clipboa
 $("iset").addEventListener("click",()=>bring($("inp").value));
 $("ifile").addEventListener("change",async e=>{const f=e.target.files[0];e.target.value="";if(!f)return;if(f.size>50000){say("ไฟล์นี้ไม่ใช่ไฟล์การตั้งค่า");return}bring(await f.text())});
 $("xfile").addEventListener("click",async()=>{code();try{await saveFile("kanchanaburi-setting.txt",new Blob([$("out").value],{type:"text/plain"}));say("ส่งไฟล์ไปบันทึกแล้ว")}catch{say("บันทึกไฟล์ไม่ได้ในหน้านี้ ใช้ปุ่มคัดลอกรหัสแทน")}});
+$("edit").addEventListener("click",()=>{if(mode==="pre"||!ord){freeze();edit=true}else edit=!edit;tag2();draw();code()});
+$("days").addEventListener("click",e=>{const n=e.target.closest("button");if(!n||!ord)return;const d=n.dataset;let f="";
+ if(d.mv){const q=ord[d.d].q,i=+d.i,j=i+ +d.mv;if(j<0||j>=q.length)return;[q[i],q[j]]=[q[j],q[i]];f=`[data-mv="${d.mv}"][data-d="${d.d}"][data-i="${j}"]`}
+ else if(d.day){drop(d.k2);slot(d.k2,[+d.day]);pin[d.k2]=+d.day}else if(d.rm){drop(d.rm);pk.delete(d.rm);delete pin[d.rm]}else return;
+ tag2();draw();code();if(f){const g=$("days").querySelector(f);if(g)(g.disabled?g.parentElement.querySelector("button:not(:disabled)"):g)?.focus({preventScroll:true}),g.scrollIntoView({block:"center"})}});
+$("days").addEventListener("change",e=>{const d=e.target.dataset;if(!ord||!(d.rs||d.st))return;if(d.rs){if(!okTok(e.target.value))return;ord[d.d].q[+d.rs]=e.target.value}else{const m=e.target.value.split(":");if(m.length!==2)return;ord[d.st].s=+m[0]*60+ +m[1]}tag2();draw();code()});
+let got={};const NEAR=["stay","bri","sky","era","kit","sai","noi","kra","mal","saf","tre","mee","befa"];$("cx").innerHTML='<option value="">เลือกที่ใกล้ที่สุด</option>'+NEAR.map(k=>`<option value="${k}">${k==="stay"?"ที่พัก แก่งเสี้ยน":nm(k)}</option>`).join("");
+const seeC=()=>{const t=$("cp").value.trim();got=t?gmap(t):{};if(got.n)$("cn").value=got.n;const p=got.p,bad=p&&!(p[0]>5&&p[0]<21&&p[1]>97&&p[1]<106);if(bad)got.p=null;$("cxl").hidden=!!got.p;
+ $("cst").textContent=!t?"":bad?"พิกัดนี้อยู่นอกประเทศไทย ลองคัดลอกใหม่":got.p?`พบพิกัด ${got.p[0].toFixed(5)}, ${got.p[1].toFixed(5)}`:got.link?"ลิงก์แบบสั้นไม่มีพิกัดในตัว เลือกว่าใกล้ที่ไหนเพื่อคำนวณเวลาโดยประมาณ หรือวางพิกัดต่อท้ายลิงก์ ปุ่มเปิดแผนที่จะใช้ลิงก์นี้":"ยังไม่พบพิกัด เลือกว่าใกล้ที่ไหน"};
+$("cp").addEventListener("input",seeC);seeC();
+$("cadd").addEventListener("click",()=>{const say=t=>$("cst").textContent=t,n=clean($("cn").value),nr=$("cx").value,p=got.p||(nr?XY[nr]:null);if(!n){say("ใส่ชื่อสถานที่ก่อน");$("cn").focus();return}if(!p){say("ยังไม่รู้ตำแหน่ง เลือกว่าใกล้ที่ไหน หรือวางพิกัด");$("cx").focus();return}
+ const k="abcdefghijkl".split("").map(c=>"x"+c).find(c=>!cus[c]);if(!k){say("เพิ่มได้สูงสุด 12 ที่ ลบบางที่ก่อน");return}
+ const mn=i=>{const m=$(i).value.split(":");return m.length===2?+m[0]*60+ +m[1]:""};if(mn("cc")!==""&&mn("cc")<=mn("co")){say("เวลาปิดต้องหลังเวลาเปิด");return}
+ const e=$("ck").value==="e";if(!reg(k,{t:e?"e":"p",n,la:p[0],lo:p[1],ap:got.p?0:1,d:$("cd").value||60,o:mn("co"),c:mn("cc"),a:$("ca").value,h:$("cch").value,u:got.u})){say("ข้อมูลไม่ครบ ลองใหม่");return}
+ if(!e){pk.add(k);mode="my";if(ord)slot(k,[1,2])}
+ const far=raw("krua",k)/1.2>100;for(const i of["cp","cn","ca","cch"])$(i).value="";$("cx").value="";got={};seeC();tag2();draw();code();
+ say(`เพิ่ม ${n} แล้ว`+(e?" เลือกใช้ได้ในช่องร้านของแต่ละมื้อ":plan&&!ord&&plan.out.includes(k)?" แต่เวลายังไม่พอ ดูคำแนะนำด้านล่าง":"")+(far?" ที่นี่อยู่ไกลจากตัวเมืองกาญจน์มาก":""))});
 ready=true;read();code();
 for(const ev of["click","change","input"])document.addEventListener(ev,e=>{if(e.target.id!=="out")code()});
 let blob;
@@ -385,7 +486,7 @@ async function image(){
  const wrap=(s,w)=>{const o=[];let l="";for(const q of seg?[...seg.segment(s)].map(z=>z.segment):s.split(/(?= )/)){if(l&&x.measureText(l+q).width>w){o.push(l.trim());l=q}else l+=q}if(l.trim())o.push(l.trim());return o};
  const paint=()=>{let y=0;const T=(s,X,size,w,col,mw)=>{x.font=`${w} ${size}px ${F}`;x.fillStyle=col;for(const l of wrap(s,mw)){y+=size*1.45;x.fillText(l,X,y)}};
   x.fillStyle="#fff";x.fillRect(0,0,W,c.height);x.fillStyle="#0a5554";x.fillRect(0,0,W,210);
-  y=18;T("ทริปกาญจนบุรี 26–27 ธ.ค. 2569",60,52,700,"#fff",960);T(mode==="pre"||!plan?[D1[a].n,E[v].n,D2[b].n].join("  |  "):"แผนที่เลือกเอง "+(list().length)+" ที่",60,34,600,"#b5f2ea",960);y=225;
+  y=18;T("ทริปกาญจนบุรี 26–27 ธ.ค. 2569",60,52,700,"#fff",960);T(!manual()&&(mode==="pre"||!plan)?[D1[a].n,E[v].n,D2[b].n].join("  |  "):"แผนที่เลือกเอง "+(list().length)+" ที่",60,34,600,"#b5f2ea",960);y=225;
   const dd=priced();for(const[t,d]of[["เสาร์ 26 ธ.ค.",dd[0]],["อาทิตย์ 27 ธ.ค.",dd[1]]]){
    T(t,60,42,700,"#0a6566",960);T(`ค่าเข้า ${Bt(d.tk)} บาท  |  อาหารราว ${Bt(d.ml)} บาท`,60,25,400,"#48625f",960);y+=16;
    for(const[i,r]of d.t.entries()){const y0=y;x.font=`700 32px ${F}`;x.fillStyle="#0b2b2a";x.fillText(r[0],60,y+46);
